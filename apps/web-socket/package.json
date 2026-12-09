@@ -21,7 +21,7 @@
     "ioredis": "^5.4.1",
     "kafkajs": "^2.2.4",
     "simple-git": "^3.27.0",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/express": "^4.17.21",
